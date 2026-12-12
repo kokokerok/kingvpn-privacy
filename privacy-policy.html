@@ -51,18 +51,23 @@
       html { scroll-padding-top: 88px; }
     }
 
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+    }
+
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg-0);
       background-image:
-        radial-gradient(ellipse 90% 55% at 50% -15%, rgba(6, 182, 212, 0.18), transparent 62%),
+        radial-gradient(ellipse 90% 55% at 50% -10%, rgba(6, 182, 212, 0.18), transparent 62%),
         radial-gradient(ellipse 55% 45% at 95% 5%, rgba(37, 99, 235, 0.14), transparent 58%),
         radial-gradient(ellipse 45% 35% at 5% 25%, rgba(245, 158, 11, 0.06), transparent 60%);
-      background-attachment: fixed;
+      background-repeat: no-repeat;
       color: var(--text-1);
       line-height: 1.7;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      overscroll-behavior-y: auto;
     }
 
     html[dir="rtl"] body {
@@ -87,6 +92,8 @@
       border: 1px solid rgba(56, 189, 248, 0.18);
       direction: ltr;
       display: inline-block;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
 
     /* Reading Progress Bar */
@@ -302,6 +309,9 @@
       align-items: center;
       gap: 6px;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+      touch-action: pan-x;
       scrollbar-width: none;
       padding: 8px 16px;
       border-top: 1px solid rgba(148, 163, 184, 0.08);
@@ -354,18 +364,24 @@
       background: linear-gradient(180deg, #0B1328 0%, #060B18 100%);
       border-inline-start: 1px solid var(--border);
       box-shadow: -20px 0 50px rgba(0, 0, 0, 0.6);
-      transform: translateX(105%);
-      transition: transform 0.28s var(--ease);
+      transform: translate3d(105%, 0, 0);
+      visibility: hidden;
+      pointer-events: none;
+      transition: transform 0.26s var(--ease), visibility 0.26s;
       display: flex;
       flex-direction: column;
       padding: 18px;
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
     }
     html[dir="rtl"] .drawer {
-      transform: translateX(-105%);
+      transform: translate3d(-105%, 0, 0);
     }
     .drawer.open {
-      transform: translateX(0) !important;
+      transform: translate3d(0, 0, 0) !important;
+      visibility: visible;
+      pointer-events: auto;
     }
 
     .drawer-head {
@@ -923,6 +939,8 @@
       border-radius: 6px;
       margin-bottom: 8px;
       direction: ltr;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
     .perm-item h4 {
       font-size: 0.93rem;
@@ -1862,11 +1880,13 @@
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const sec = entry.target.dataset.observe;
+          const ribbon = document.getElementById('mobileRibbon');
           document.querySelectorAll('#desktopNav a, #mobileRibbon a, .toc-list a').forEach((link) => {
             const match = link.dataset.sec === sec;
             link.classList.toggle('active', match);
-            if (match && link.classList.contains('ribbon-chip')) {
-              link.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+            if (match && link.classList.contains('ribbon-chip') && ribbon && ribbon.offsetParent !== null) {
+              const targetLeft = link.offsetLeft - (ribbon.clientWidth - link.clientWidth) / 2;
+              ribbon.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
             }
           });
         });
