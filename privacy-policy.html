@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — King VPN Pro</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: #ffffff;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .lang-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn:hover { background: rgba(56, 189, 248, 0.22); }
+    h2 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    p, li { color: var(--text); font-size: 0.97rem; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-inline-start: 6px;
+    }
+    .box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+    .hidden { display: none; }
+    [dir="rtl"] { font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="pageTitle">Privacy Policy <span class="badge">King VPN Pro</span></h1>
+        <p class="subtitle" id="pageSub">Package: com.kingvpn.pro &bull; Effective Date: December 12, 2026</p>
+      </div>
+      <button class="lang-btn" id="toggleLang" onclick="toggleLanguage()">العربية</button>
+    </header>
+
+    <!-- ENGLISH SECTION -->
+    <main id="contentEn" dir="ltr">
+      <p>
+        This Privacy Policy explains how <strong>King VPN Pro</strong> (<code>com.kingvpn.pro</code>) handles
+        information when you use our Android application. Protecting your privacy is our core priority.
+      </p>
+
+      <h2>1. Strict No-Logs Policy</h2>
+      <div class="box">
+        <strong>We do not collect, log, monitor, store, or sell your online activity.</strong>
+        <ul>
+          <li>We do not log browsing history, visited websites, traffic destinations, or data contents.</li>
+          <li>We do not log DNS queries or session traffic payloads.</li>
+          <li>Connection diagnostics shown locally on your device are masked and stay strictly on your device.</li>
+        </ul>
+      </div>
+
+      <h2>2. Use of Android VpnService</h2>
+      <p>
+        King VPN Pro uses the Android <code>VpnService</code> API exclusively to create an encrypted,
+        device-level tunnel between your device and remote VPN servers (supporting OpenVPN, V2Ray/Xray,
+        SSH, UDP, SlowDNS, and Psiphon). This tunnel protects your network traffic on public Wi-Fi and
+        mobile networks. We do not redirect, manipulate, or monetize traffic from other apps.
+      </p>
+
+      <h2>3. Information Collected by Third-Party Services</h2>
+      <p>
+        To keep the application free and stable, King VPN Pro integrates limited third-party SDKs that may
+        collect non-browsing technical identifiers:
+      </p>
+      <ul>
+        <li>
+          <strong>Google AdMob (Advertising):</strong> Used to display banner, interstitial, app-open, and
+          rewarded ads. AdMob may collect your device's Advertising ID, IP address (for approximate region
+          and ad fraud prevention), and ad interaction diagnostics. You can reset or opt out of personalized
+          advertising in your Android device's <em>Settings &gt; Google &gt; Ads</em>. See
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Firebase (Remote Configuration &amp; Stability):</strong> Used solely to deliver updated
+          server configuration metadata and basic crash/performance diagnostics. No browsing data is ever
+          sent to Firebase.
+        </li>
+      </ul>
+
+      <h2>4. On-Device Permissions &amp; Optional Features</h2>
+      <ul>
+        <li>
+          <strong>App Split Tunneling (App Bypass):</strong> Uses Android's launcher app query locally on
+          your device so you can choose which installed apps bypass the VPN tunnel. Your app list is never
+          uploaded or shared.
+        </li>
+        <li>
+          <strong>Foreground Service (<code>specialUse</code> - VPN):</strong> Required by Android to maintain
+          a persistent encrypted VPN connection and show an ongoing status notification.
+        </li>
+        <li>
+          <strong>Optional Network Reset Helper:</strong> If you explicitly opt in from Android System
+          Settings, the app can use Android's official <code>ACTION_VOICE_CONTROL_AIRPLANE_MODE</code> API
+          to help reset your mobile network IP. This feature is completely optional and inactive by default.
+        </li>
+      </ul>
+
+      <h2>5. Data Security</h2>
+      <p>
+        All VPN traffic is encrypted in transit between your device and the VPN server, and all configuration
+        updates use encrypted HTTPS transport. Local configuration storage is encrypted on-device.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        King VPN Pro is not directed to children under the age of 13 (or the applicable age of digital
+        consent in your region), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Your Privacy Rights &amp; Data Deletion</h2>
+      <p>
+        Because we do not require user accounts and do not store personal browsing logs, we hold no personal
+        browsing records to delete. You can clear all local app preferences and cached configurations at any
+        time by clearing app storage or uninstalling King VPN Pro, and you can manage AdMob ad preferences
+        directly in your Android device settings.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect improvements or legal requirements. Any
+        changes will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions or privacy requests regarding King VPN Pro, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:support@kingvpn.pro">support@kingvpn.pro</a>
+      </p>
+    </main>
+
+    <!-- ARABIC SECTION -->
+    <main id="contentAr" dir="rtl" class="hidden">
+      <p>
+        توضح سياسة الخصوصية هذه كيفية تعامل تطبيق <strong>King VPN Pro</strong> (<code>com.kingvpn.pro</code>)
+        مع البيانات عند استخدامك للتطبيق على نظام أندرويد. حماية خصوصيتك وأمان اتصالك هما أولويتنا الأساسية.
+      </p>
+
+      <h2>1. سياسة عدم الاحتفاظ بالسجلات (No-Logs)</h2>
+      <div class="box">
+        <strong>نحن لا نجمع أو نسجل أو نخزن أو نبيع نشاط التصفح الخاص بك.</strong>
+        <ul>
+          <li>لا نقوم بتسجيل سجل التصفح أو المواقع التي تزورها أو محتوى البيانات المرسلة عبر النفق.</li>
+          <li>لا نقوم بتخزين استعلامات DNS أو بيانات الجلسات.</li>
+          <li>سجلات الحالة المحلية داخل التطبيق مشفّرة وتبقى على جهازك فقط.</li>
+        </ul>
+      </div>
+
+      <h2>2. استخدام خدمة VpnService في أندرويد</h2>
+      <p>
+        يستخدم تطبيق King VPN Pro واجهة <code>VpnService</code> الرسمية في أندرويد حصرياً لإنشاء نفق اتصال
+        مشفّر على مستوى الجهاز بين هاتفك وخوادم VPN البعيدة (عبر OpenVPN و V2Ray/Xray و SSH و UDP و SlowDNS
+        و Psiphon) لحماية اتصالك على شبكات الواي فاي العامة وبيانات الهاتف. لا يقوم التطبيق بتحويل أو التلاعب
+        بترافيك التطبيقات الأخرى لأغراض إعلانية.
+      </p>
+
+      <h2>3. البيانات التي تجمعها خدمات الطرف الثالث</h2>
+      <ul>
+        <li>
+          <strong>إعلانات Google AdMob:</strong> تُستخدم لعرض الإعلانات داخل التطبيق لدعم استمراره مجاناً. قد
+          تجمع AdMob المعرّف الإعلاني للجهاز (Advertising ID) وبيانات تقنية لمنع الاحتيال وتخصيص الإعلانات.
+          يمكنك إعادة تعيين المعرّف الإعلاني أو إيقاف الإعلانات المخصصة من إعدادات أندرويد
+          (<em>الإعدادات ← Google ← الإعلانات</em>). راجع
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a>.
+        </li>
+        <li>
+          <strong>Firebase:</strong> يُستخدم فقط لتحديث إعدادات الخوادم وتحسين استقرار التطبيق دون إرسال أي
+          بيانات تصفح.
+        </li>
+      </ul>
+
+      <h2>4. الصلاحيات والميزات الاختيارية على الجهاز</h2>
+      <ul>
+        <li>
+          <strong>استثناء التطبيقات (App Split Tunneling):</strong> يتم فحص قائمة التطبيقات المثبتة محلياً على
+          جهازك فقط لتختار التطبيقات التي تستثنيها من الـ VPN، ولا يتم رفع هذه القائمة لأي خادم.
+        </li>
+        <li>
+          <strong>الخدمة الأمامية (Foreground Service - VPN):</strong> مطلوبة من نظام أندرويد للحفاظ على اتصال
+          الـ VPN المشفّر وعرض إشعار حالة الاتصال المستمر.
+        </li>
+        <li>
+          <strong>ميزة إعادة ضبط الشبكة الاختيارية:</strong> تعمل فقط إذا اختار المستخدم تفعيلها صراحةً من
+          إعدادات النظام عبر واجهة أندرويد الرسمية <code>ACTION_VOICE_CONTROL_AIRPLANE_MODE</code>، وتبقى غير
+          مفعّلة افتراضياً.
+        </li>
+      </ul>
+
+      <h2>5. أمان البيانات</h2>
+      <p>
+        جميع بيانات الاتصال عبر الـ VPN مشفّرة أثناء النقل، كما تُستخدم اتصالات HTTPS الآمنة لجلب التحديثات
+        ويتم تخزين الإعدادات المحلية بشكل مشفّر على الجهاز.
+      </p>
+
+      <h2>6. خصوصية الأطفال</h2>
+      <p>
+        التطبيق غير موجّه للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي معلومات شخصية من الأطفال.
+      </p>
+
+      <h2>7. حقوقك وحذف البيانات</h2>
+      <p>
+        لا يتطلب التطبيق إنشاء حساب ولا يحتفظ بسجلات تصفح شخصية. يمكنك حذف جميع الإعدادات المحلية في أي وقت
+        عبر مسح بيانات التطبيق أو إزالة تثبيته من جهازك.
+      </p>
+
+      <h2>8. التعديلات على السياسة</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه عند الحاجة، وسيتم نشر أي تحديث في هذه الصفحة مع تحديث تاريخ السريان.
+      </p>
+
+      <h2>9. تواصل معنا</h2>
+      <p>
+        لأي استفسار حول الخصوصية أو التطبيق يرجى التواصل عبر البريد الإلكتروني:<br />
+        <strong>البريد:</strong> <a href="mailto:support@kingvpn.pro">krkr471@gmail.com</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 King VPN Pro. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    let isAr = false;
+    function toggleLanguage() {
+      isAr = !isAr;
+      document.getElementById('contentEn').classList.toggle('hidden', isAr);
+      document.getElementById('contentAr').classList.toggle('hidden', !isAr);
+      document.getElementById('toggleLang').textContent = isAr ? 'English' : 'العربية';
+      document.getElementById('pageTitle').innerHTML = isAr
+        ? 'سياسة الخصوصية <span class="badge">King VPN Pro</span>'
+        : 'Privacy Policy <span class="badge">King VPN Pro</span>';
+      document.getElementById('pageSub').innerHTML = isAr
+        ? 'الحزمة: com.kingvpn.pro &bull; تاريخ السريان: 12 ديسمبر 2026'
+        : 'Package: com.kingvpn.pro &bull; Effective Date: December 12, 2026';
+    }
+  </script>
+</body>
+</html>
